@@ -1,0 +1,138 @@
+body {
+  background: #061a32;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+}
+
+/* Screen layout */
+.screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.scroll {
+  justify-content: flex-start;
+}
+
+/* Typography */
+.title {
+  font-size: 46px; /* increased */
+  font-weight: 700;
+}
+
+.title-sm {
+  font-size: 32px; /* increased */
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 18px; /* increased */
+  opacity: 0.7;
+  margin-bottom: 40px;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 18px;
+}
+
+.btn-primary {
+  background: #3A86FF;
+  padding: 14px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: opacity 0.25s ease;
+  outline-offset: 2px;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-primary:focus {
+  outline: 3px solid #70A1FF;
+  outline-offset: 2px;
+}
+
+.btn-outline {
+  border: 2px solid #3A86FF;
+  padding: 14px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #3A86FF;
+  font-weight: 600;
+  transition: background 0.25s ease, opacity 0.25s ease;
+  outline-offset: 2px;
+}
+
+.btn-outline:hover {
+  background: #3A86FF22;
+  opacity: 0.9;
+}
+
+.btn-outline:focus {
+  outline: 3px solid #70A1FF;
+  outline-offset: 2px;
+}
+
+/* Card and Inputs */
+.card {
+  background: #0D233A;
+  padding: 22px;
+  border-radius: 6px;
+  width: 360px;
+  max-width: 90vw;
+  box-shadow: 0px 4px 18px rgba(0,0,0,0.25);
+}
+
+.input,
+.select {
+  background: #07182B;
+  color: #fff;
+  border: 1px solid #3A86FF;
+  padding: 10px;
+  border-radius: 6px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.input::placeholder,
+.select::placeholder {
+  color: #8cb1ff;
+}
+
+.input:focus,
+.select:focus {
+  border-color: #70A1FF;
+  box-shadow: 0 0 8px #3A86FF88;
+  outline: none;
+}
+
+.button {
+  background: #3A86FF;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+  outline-offset: 2px;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+.button:focus {
+  outline: 3px solid #70A1FF;
+  outline-offset: 2px;
+}
